@@ -5,13 +5,14 @@
   --color-taupe: #A89F91;
   --color-gold: #C5B358;
   --color-forest: #2C3E30;
-  --color-saffron: #BF5700; /* Burnt Saffron roughly */
-  
+  --color-saffron: #BF5700;
+  /* Burnt Saffron roughly */
+
   /* Text Colors */
   --text-primary: var(--color-charcoal);
   --text-secondary: var(--color-taupe);
   --background: var(--color-ivory);
-  
+
   /* Spacing */
   --space-xs: 0.5rem;
   --space-sm: 1rem;
@@ -19,19 +20,19 @@
   --space-lg: 4rem;
   --space-xl: 8rem;
   --space-2xl: 12rem;
-  
+
   /* Transitions */
   --transition-slow: 0.8s ease-out;
   --transition-medium: 0.5s ease-out;
 }
 
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root {
     --background: #0F0F0F;
     --text-primary: #EAEAEA;
     --text-secondary: #888888;
   }
-}
+} */
 
 * {
   box-sizing: border-box;
@@ -55,7 +56,12 @@ a {
   text-decoration: none;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-serif);
   font-weight: 300;
   line-height: 1.2;
